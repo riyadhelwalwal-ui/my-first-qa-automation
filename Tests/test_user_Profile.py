@@ -24,4 +24,4 @@ def test_user_status(carrunt_user):
 #balance test
 
 def test_user_balance(carrunt_user):
-    assert carrrunt_user["balance"] == 1500
+    assert carrunt_user["balance"] == 1500
